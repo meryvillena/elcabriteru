@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Tienda · El Cabriteru (muestra)</title><link rel="stylesheet" href="wire.css?v=62"><script src="diseno/pieles.js?v=62"></script></head>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Tienda · El Cabriteru (muestra)</title><link rel="stylesheet" href="wire.css?v=63"><script src="diseno/pieles.js?v=63"></script></head>
 <body data-p="tienda">
 <main>
 <h1 style="position:absolute;clip-path:inset(50%)">Tienda de quesos azules</h1>
@@ -9,7 +9,7 @@
 <section id="lista" hidden><div class="fila" style="border:0"><h2>Todos los quesos</h2><button class="b" id="vf">Ver uno a uno</button></div><div id="li" class="t3"></div></section>
 <figure class="corte"><img src="diseno/fotos/corte.jpg" alt="Queso azul de El Cabriteru cortado, con las vetas a la vista, sobre pizarra" loading="lazy"></figure><section class="t2 usos"><div class="ta"><h3>Cómo se conserva</h3><p>En la nevera, entre 4 y 8 °C. Si lo prefieres al vacío, te lo envasamos sin coste: márcalo en el carrito.</p></div><div class="ta"><h3>Con qué se toma</h3><p>Con sidra y pan de centeno, como en nuestras catas. También le van bien las nueces, la pera y la manzana. Si prefieres vino, mejor blanco que tinto.</p></div></section>
 <section class="prueba"><h2>¿Prefieres probarlos antes?</h2><p>En la visita se catan los tres.</p><a class="b" href="visita.html">Ver la visita</a></section></main>
-<script src="wire.js?v=62"></script><script>
+<script src="wire.js?v=63"></script><script>
 const K=Object.keys(QUESOS),N=K.length,vu=x=>((x%N)+N)%N,quieto=matchMedia('(prefers-reduced-motion:reduce)').matches,es=$('#es'),PASO=()=>PIEL.paso?PIEL.paso(es.clientWidth):Math.max(150,es.clientWidth*.34);
 let ini=Math.max(0,K.indexOf(location.hash.slice(1))),pos=ini,meta=ini,vel=0,act=-1,t='',c=1,g=null,anda=false;
 $('#qs').innerHTML=K.map(k=>`<div class="q">${(PIEL.dib||dib)(QUESOS[k])}</div>`).join('');const L=$$('.q');
